@@ -1,34 +1,53 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>PopPet — Privacy Policy</title>
+    <title>PopPet Studio — Política de Privacidad / Privacy Policy</title>
     <style>
-      body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #18181b; background: #f8f7f4; }
-      h1, h2 { font-weight: 600; }
-      h1 { font-size: 1.75rem; }
-      h2 { font-size: 1.15rem; margin-top: 1.75rem; }
-      p, li { color: #3f3f46; }
+      body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0b0d13; color: #f0f2f8; margin: 0; padding: 20px; line-height: 1.65; }
+      .wrap { max-width: 760px; margin: 0 auto; }
+      .topbar { position: sticky; top: 12px; z-index: 10; display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; background: rgba(20, 24, 34, 0.92); backdrop-filter: blur(8px); border: 1px solid #2b334b; border-radius: 12px; padding: 10px 14px; }
+      .back-btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 9px; background: #5fa4f9; color: #07090e; text-decoration: none; font-size: 13px; font-weight: 700; }
+      .back-btn:hover { background: #7bb5ff; }
+      .brand { font-size: 12px; font-weight: 700; color: #9aa2b8; letter-spacing: 0.04em; text-transform: uppercase; }
+      main { background: #141822; border: 1px solid #2b334b; border-radius: 16px; padding: 26px; }
+      h1 { color: #5fa4f9; margin-top: 0; font-size: 1.4rem; }
+      h2 { color: #1fd88a; font-size: 1.05rem; margin-top: 1.4rem; }
+      p, li { color: #c7cee0; font-size: 0.94rem; }
+      a.mail { color: #5fa4f9; }
+      hr { border: 0; border-top: 1px solid #2b334b; margin: 26px 0; }
     </style>
   </head>
   <body>
-    <h1>Privacy Policy — PopPet</h1>
-    <p><strong>Last updated:</strong> 2026</p>
-    <p>PopPet ("the App") processes all pet portraits locally on your device. We do not upload, store, or transmit your photos to external servers.</p>
-    <h2>1. Data We Do Not Collect</h2>
-    <ul>
-      <li>Photos selected from your gallery or captured with the camera stay strictly on your device.</li>
-      <li>No account registration, analytics trackers, or third-party advertising SDKs are used.</li>
-    </ul>
-    <h2>2. In-App Purchases</h2>
-    <p>PopPet Pro is a one-time non-consumable purchase processed securely by Google Play or Amazon Appstore. We only store your local unlock state on your device.</p>
-    <h2>3. Permissions</h2>
-    <ul>
-      <li><strong>Camera &amp; Photos:</strong> Used solely when you choose to take or import a photo.</li>
-      <li><strong>Storage:</strong> Used solely to save your exported artwork to Pictures/PopPet or Downloads/PopPet.</li>
-    </ul>
-    <h2>4. Contact</h2>
-    <p>If you have any questions about this Privacy Policy, contact us through the store listing support email.</p>
+    <div class="wrap">
+      <div class="topbar">
+        <a class="back-btn" href="./index.html" onclick="if (history.length > 1) { history.back(); return false; }">← Volver a PopPet / Back</a>
+        <span class="brand">PopPet Studio</span>
+      </div>
+      <main>
+        <h1>PopPet Studio — Política de Privacidad</h1>
+        <p><strong>Última actualización:</strong> Diciembre 2026</p>
+        <h2>1. Procesamiento 100 % local en tu dispositivo</h2>
+        <p>PopPet procesa todas tus fotografías de mascotas localmente mediante algoritmos en tu dispositivo (HTML5 Canvas y Web Workers). <strong>No subimos, almacenamos ni compartimos tus fotos en servidores externos</strong> ni las utilizamos para entrenar modelos de IA.</p>
+        <h2>2. Permisos de cámara y almacenamiento</h2>
+        <p>La cámara y la galería se usan exclusivamente cuando eliges una fotografía para transformarla o cuando guardas tu obra exportada (PNG, SVG o PDF) en las carpetas públicas de tu dispositivo (<code>Pictures/PopPet</code> o <code>Downloads/PopPet</code>).</p>
+        <h2>3. Compras integradas</h2>
+        <p>Las compras dentro de la aplicación en Android son procesadas de forma segura por Google Play Billing o Amazon Appstore IAP. PopPet no recopila ni almacena datos de tarjetas bancarias.</p>
+        <h2>4. Contacto</h2>
+        <p>Para consultas sobre privacidad: <a class="mail" href="mailto:lazarogomez.daniel@gmail.com">lazarogomez.daniel@gmail.com</a></p>
+        <hr />
+        <h1>PopPet Studio — Privacy Policy</h1>
+        <p><strong>Last updated:</strong> December 2026</p>
+        <h2>1. 100% On-Device Processing</h2>
+        <p>PopPet processes all pet photographs entirely on your device using local algorithmic rendering. <strong>We never upload, store, or share your photos on external servers</strong>, nor do we use them to train AI models.</p>
+        <h2>2. Camera &amp; Storage Permissions</h2>
+        <p>Camera and photo library access are used solely when you select a photo to edit or when you export your artwork (PNG, SVG, or PDF) to your device gallery/downloads folder.</p>
+        <h2>3. In-App Purchases</h2>
+        <p>In-app purchases on Android are processed securely by Google Play Billing or Amazon Appstore IAP. PopPet does not collect or store payment card information.</p>
+        <h2>4. Contact</h2>
+        <p>Privacy inquiries: <a class="mail" href="mailto:lazarogomez.daniel@gmail.com">lazarogomez.daniel@gmail.com</a></p>
+      </main>
+    </div>
   </body>
 </html>
