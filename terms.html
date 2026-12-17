@@ -1,24 +1,49 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>PopPet — Terms of Use</title>
+    <title>PopPet Studio — Términos de Uso / Terms of Use</title>
     <style>
-      body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #18181b; background: #f8f7f4; }
-      h1, h2 { font-weight: 600; }
-      h1 { font-size: 1.75rem; }
-      h2 { font-size: 1.15rem; margin-top: 1.75rem; }
-      p { color: #3f3f46; }
+      body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0b0d13; color: #f0f2f8; margin: 0; padding: 20px; line-height: 1.65; }
+      .wrap { max-width: 760px; margin: 0 auto; }
+      .topbar { position: sticky; top: 12px; z-index: 10; display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; background: rgba(20, 24, 34, 0.92); backdrop-filter: blur(8px); border: 1px solid #2b334b; border-radius: 12px; padding: 10px 14px; }
+      .back-btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 9px; background: #5fa4f9; color: #07090e; text-decoration: none; font-size: 13px; font-weight: 700; }
+      .back-btn:hover { background: #7bb5ff; }
+      .brand { font-size: 12px; font-weight: 700; color: #9aa2b8; letter-spacing: 0.04em; text-transform: uppercase; }
+      main { background: #141822; border: 1px solid #2b334b; border-radius: 16px; padding: 26px; }
+      h1 { color: #5fa4f9; margin-top: 0; font-size: 1.4rem; }
+      h2 { color: #f59f33; font-size: 1.05rem; margin-top: 1.4rem; }
+      p { color: #c7cee0; font-size: 0.94rem; }
+      a.mail { color: #5fa4f9; }
+      hr { border: 0; border-top: 1px solid #2b334b; margin: 26px 0; }
     </style>
   </head>
   <body>
-    <h1>Terms of Use — PopPet</h1>
-    <p><strong>Last updated:</strong> 2026</p>
-    <p>By using PopPet, you agree to these Terms of Use.</p>
-    <h2>1. License &amp; Artwork Ownership</h2>
-    <p>You retain full rights to the portraits and artwork you create with PopPet. Free-tier exports include a PopPet watermark; upgrading to PopPet Pro removes all watermarks and unlocks all styles and print-ready exports.</p>
-    <h2>2. Purchases &amp; Refunds</h2>
-    <p>PopPet Pro is a one-time purchase handled by Google Play or Amazon Appstore under their respective refund policies. You can restore previous purchases at any time from the Pro modal.</p>
+    <div class="wrap">
+      <div class="topbar">
+        <a class="back-btn" href="./index.html" onclick="if (history.length > 1) { history.back(); return false; }">← Volver a PopPet / Back</a>
+        <span class="brand">PopPet Studio</span>
+      </div>
+      <main>
+        <h1>PopPet Studio — Términos de Uso</h1>
+        <p><strong>Última actualización:</strong> Diciembre 2026</p>
+        <h2>1. Licencia y propiedad de tus obras</h2>
+        <p>Conservas el 100 % de los derechos sobre las fotografías que importas y las ilustraciones que exportas con PopPet para uso personal o impresión.</p>
+        <h2>2. Compras integradas y restauración</h2>
+        <p>El desbloqueo PopPet Pro es un pago único gestionado por Google Play o Amazon Appstore. Puedes restaurar tu compra en cualquier momento desde la app con la misma cuenta de tienda.</p>
+        <h2>3. Disponibilidad y contacto</h2>
+        <p>La aplicación funciona sin conexión para el procesamiento artístico. Contacto: <a class="mail" href="mailto:lazarogomez.daniel@gmail.com">lazarogomez.daniel@gmail.com</a></p>
+        <hr />
+        <h1>PopPet Studio — Terms of Use</h1>
+        <p><strong>Last updated:</strong> December 2026</p>
+        <h2>1. Ownership of Your Artwork</h2>
+        <p>You retain 100% ownership of the photographs you import and the artwork you export with PopPet for personal use and printing.</p>
+        <h2>2. In-App Purchases &amp; Restoration</h2>
+        <p>PopPet Pro is a one-time entitlement managed by Google Play or Amazon Appstore. You may restore your purchase at any time using the same store account.</p>
+        <h2>3. Availability &amp; Contact</h2>
+        <p>The app performs all artistic rendering locally on your device. Contact: <a class="mail" href="mailto:lazarogomez.daniel@gmail.com">lazarogomez.daniel@gmail.com</a></p>
+      </main>
+    </div>
   </body>
 </html>
